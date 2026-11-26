@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #32190F, #815331);
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #3D3028;
+}
+
+body > h1 {
+    color: #FFF8EC;
+    font-size: 30px;
+}
+
+body > h2 {
+    color: #D6B77C;
+}
+
+body > p {
+    color: #FFF8EC;
+    font-size: 17px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #FFFCF7;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px #0005;
+}
+
+form label {
+    text-align: left;
+    font-weight: bold;
+    color: #663B25;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D6C4AE;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+form input[type="submit"] {
+    padding: 14px;
+    background: #663B25;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background: #A87949;
+}
+
+form a {
+    color: #663B25;
+    text-decoration: none;
+}
+
+form a:hover {
+    color: #A87949;
+    text-decoration: underline;
+}
+
+body > img {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+}
