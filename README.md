@@ -64,25 +64,8 @@ Git e GitHub: versionamento e armazenamento do projeto.
 
 📂 Estrutura do Projeto
 
-Projeto-Cacau/
-│
-├── index.html
-│
-├── HTML/
-│   ├── Menu.html
-│   ├── pagina 1.html
-│   ├── pagina 2.html
-│   └── pagina 3.html
-│
-├── CSS/
-│   ├── cadastro.css
-│   ├── menu.css
-│   ├── historia.css
-│   ├── catalogo.css
-│   └── sobre.css
-│
-└── IMG/
-    └── Imagens e GIFs do projeto
+<img width="710" height="498" alt="image" src="https://github.com/user-attachments/assets/9756422b-8d23-405b-b269-79bd35c5f23f" />
+
 
 🚀 Como Executar
 
